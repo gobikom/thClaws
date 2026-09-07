@@ -36,7 +36,7 @@ Prices are **what you pay** — upstream cost with the 1.25× platform markup al
 
 A context marked **`?`** was never published by the provider — it is that provider's blanket default, kept because a missing window breaks model pickers. Treat it as a lower bound, not a specification.
 
-630 models across 14 providers.
+633 models across 14 providers.
 
 ### Anthropic
 
@@ -45,6 +45,7 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `claude-3-5-haiku` | 200k | $1.00 | $0.10 | $5.00 |
 | `claude-3-5-sonnet` | 200k | $3.75 | $0.38 | $18.75 |
 | `claude-fable-5` | 1M | $12.50 | $1.25 | $62.50 |
+| `claude-fable-5-1` | 1M | $12.50 | $1.25 | $62.50 |
 | `claude-haiku-4-5` | 200k | $1.25 | $0.12 | $6.25 |
 | `claude-haiku-4-5-20251001` | 200k | $1.25 | $0.12 | $6.25 |
 | `claude-opus-4-1-20250805` | 200k | $18.75 | $1.88 | $93.75 |
@@ -119,6 +120,7 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `gpt-5.6-luna` | 1.05M | $0.25 | — | $1.50 |
 | `gpt-5.6-sol` | 1.05M | $5.00 | — | $25.00 |
 | `gpt-5.6-terra` | 1.05M | $2.50 | — | $15.00 |
+| `gpt-6-astra` | 922k | $12.50 | — | $62.50 |
 | `o1` | 200k | $18.75 | $9.38 | $75.00 |
 | `o1-2024-12-17` | 200k | $18.75 | $9.38 | $75.00 |
 | `o1-mini` | 128k | $1.38 | — | $5.50 |
@@ -170,6 +172,7 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `gemini-3.5-transcribe` | 1M? | $2.50 | — | $15.00 |
 | `gemini-3.6-flash` | 1.04858M | $0.94 | — | $4.69 |
 | `gemini-3.7-flash` | 1.04858M | $0.94 | — | $4.69 |
+| `gemini-3.8-flash` | 1.04858M | $0.94 | — | $4.69 |
 | `gemini-flash-latest` | 1.04858M | $0.38 | $0.04 | $3.12 |
 | `gemini-flash-lite-latest` | 1.04858M | $0.12 | $0.01 | $0.50 |
 | `gemini-pro-latest` | 1.04858M | $1.56 | $0.16 | $12.50 |
@@ -188,25 +191,23 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `amazon/nova-micro-v1` | 128k | $0.04 | — | $0.18 |
 | `amazon/nova-premier-v1` | 1M | $3.12 | — | $15.62 |
 | `amazon/nova-pro-v1` | 300k | $1.00 | — | $4.00 |
-| `anthracite-org/magnum-v4-72b` | 16k | $3.75 | — | $6.25 |
+| `anthracite-org/magnum-v4-72b` | 16k | $3.12 | — | $6.25 |
 | `anthropic/claude-3-haiku` | 200k | $0.31 | — | $1.56 |
 | `anthropic/claude-fable-5` | 1M | $12.50 | $1.25 | $62.50 |
+| `anthropic/claude-fable-5.1` | 1M | $12.50 | — | $62.50 |
 | `anthropic/claude-haiku-4.5` | 200k | $1.25 | $0.12 | $6.25 |
 | `anthropic/claude-opus-4` | 200k | $18.75 | $1.88 | $93.75 |
 | `anthropic/claude-opus-4.1` | 200k | $18.75 | $1.88 | $93.75 |
 | `anthropic/claude-opus-4.5` | 200k | $6.25 | $0.62 | $31.25 |
 | `anthropic/claude-opus-4.6` | 1M | $6.25 | $0.62 | $31.25 |
 | `anthropic/claude-opus-4.7` | 1M | $6.25 | $0.62 | $31.25 |
-| `anthropic/claude-opus-4.7-fast` | 1M | $37.50 | — | $187.50 |
 | `anthropic/claude-opus-4.8` | 1M | $6.25 | — | $31.25 |
-| `anthropic/claude-opus-4.8-fast` | 1M | $12.50 | — | $62.50 |
 | `anthropic/claude-opus-5` | 1M | $6.25 | — | $31.25 |
-| `anthropic/claude-opus-5-fast` | 1M | $12.50 | — | $62.50 |
 | `anthropic/claude-sonnet-4` | 1M | $3.75 | $0.38 | $18.75 |
 | `anthropic/claude-sonnet-4.5` | 1M | $3.75 | $0.38 | $18.75 |
 | `anthropic/claude-sonnet-4.6` | 1M | $3.75 | $0.38 | $18.75 |
 | `anthropic/claude-sonnet-5` | 1M | $2.50 | — | $12.50 |
-| `arcee-ai/trinity-large-thinking` | 262k | $0.28 | — | $1.06 |
+| `arcee-ai/trinity-large-thinking` | 262k | $0.31 | — | $1.00 |
 | `baidu/ernie-4.5-vl-424b-a47b` | 123k | $0.53 | — | $1.56 |
 | `bytedance-seed/seed-1.6` | 262k | $0.31 | — | $2.50 |
 | `bytedance-seed/seed-1.6-flash` | 262k | $0.09 | — | $0.38 |
@@ -221,7 +222,7 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `cohere/command-r-plus-08-2024` | 128k | $3.12 | — | $12.50 |
 | `cohere/command-r7b-12-2024` | 128k | $0.05 | — | $0.19 |
 | `cohere/north-mini-code:free` | 256k | free | — | free |
-| `deepseek/deepseek-chat` | 164k | $0.32 | — | $1.29 |
+| `deepseek/deepseek-chat` | 164k | $0.40 | — | $1.11 |
 | `deepseek/deepseek-chat-v3-0324` | 164k | $0.31 | — | $1.25 |
 | `deepseek/deepseek-chat-v3.1` | 33k | $0.69 | — | $2.06 |
 | `deepseek/deepseek-r1` | 64k | $0.88 | — | $3.12 |
@@ -230,11 +231,11 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `deepseek/deepseek-v3.1-terminus` | 164k | $0.34 | — | $1.25 |
 | `deepseek/deepseek-v3.2` | 131k | $0.34 | — | $0.50 |
 | `deepseek/deepseek-v3.2-exp` | 164k | $0.34 | — | $0.51 |
-| `deepseek/deepseek-v4-flash` | 1.04858M | $0.10 | — | $0.21 |
-| `deepseek/deepseek-v4-flash-0731` | 1.04858M | $0.06 | — | $0.11 |
+| `deepseek/deepseek-v4-flash` | 1.04858M | $0.11 | — | $0.21 |
+| `deepseek/deepseek-v4-flash-0731` | 1.04858M | $0.08 | — | $0.22 |
 | `deepseek/deepseek-v4-flash-vision-exp` | 1.04858M | $0.28 | — | $0.83 |
-| `deepseek/deepseek-v4-pro` | 1.04858M | $0.72 | — | $1.45 |
-| `deepseek/deepseek-v4-pro-0813` | 1.04858M | $0.83 | — | $2.48 |
+| `deepseek/deepseek-v4-pro` | 1.04858M | $1.06 | — | $2.12 |
+| `deepseek/deepseek-v4-pro-0813` | 1.04858M | $0.72 | — | $2.17 |
 | `dots-studio/dots-3-note-preview:free` | 512k | free | — | free |
 | `google/gemini-2.5-flash` | 1.04858M | $0.38 | — | $3.12 |
 | `google/gemini-2.5-flash-lite` | 1.04858M | $0.12 | $0.01 | $0.50 |
@@ -253,6 +254,7 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `google/gemini-3.5-flash-lite` | 1.04858M | $0.38 | — | $3.12 |
 | `google/gemini-3.6-flash` | 1.04858M | $0.94 | — | $4.69 |
 | `google/gemini-3.7-flash` | 1.04858M | $0.94 | — | $4.69 |
+| `google/gemini-3.8-flash` | 1.04858M | $0.94 | — | $4.69 |
 | `google/gemma-2-27b-it` | 8k | $0.81 | — | $0.81 |
 | `google/gemma-3-12b-it` | 131k | $0.06 | — | $0.19 |
 | `google/gemma-3-27b-it` | 131k | $0.10 | — | $0.56 |
@@ -263,28 +265,32 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `google/gemma-4-31b-it:free` | 262k | free | — | free |
 | `gryphe/mythomax-l2-13b` | 4k | $0.07 | — | $0.07 |
 | `ibm-granite/granite-4.0-h-micro` | 131k | $0.02 | — | $0.14 |
-| `ibm-granite/granite-4.1-8b` | 131k | $0.06 | — | $0.12 |
+| `ibm-granite/granite-4.2-8b` | 131k | $0.12 | — | $0.19 |
 | `inception/mercury-2` | 128k | $0.31 | $0.03 | $0.94 |
+| `inception/mercury-2.5-preview` | 260k | $0.05 | — | $0.19 |
 | `inclusionai/ling-3.0-flash` | 262k | $0.03 | — | $0.08 |
+| `inclusionai/ling-3.0-flash-fin` | 262k | $0.07 | — | $0.22 |
 | `inclusionai/ling-3.0-flash-fin:free` | 262k | free | — | free |
-| `kwaipilot/kat-coder-air-v2.5` | 256k | $0.19 | — | $0.75 |
+| `inclusionai/ling-3.0-flash-sante:free` | 262k | free | — | free |
 | `kwaipilot/kat-coder-pro-v2` | 256k | $0.38 | — | $1.50 |
 | `kwaipilot/kat-coder-pro-v2.5` | 256k | $0.93 | — | $3.70 |
 | `liquid/lfm-2.5-2.6b:free` | 66k | free | — | free |
-| `mancer/weaver` | 8k | $0.62 | — | $0.94 |
+| `mancer/weaver` | 8k | $0.50 | — | $0.94 |
 | `meituan/longcat-2.0` | 1.04876M | $0.38 | — | $1.50 |
 | `meta-llama/llama-3.1-70b-instruct` | 131k | $0.50 | — | $0.50 |
 | `meta-llama/llama-3.1-8b-instruct` | 16k | $0.06 | — | $0.10 |
 | `meta-llama/llama-3.2-1b-instruct` | 60k | $0.03 | — | $0.25 |
 | `meta-llama/llama-3.2-3b-instruct` | 80k | $0.06 | — | $0.41 |
-| `meta-llama/llama-3.3-70b-instruct` | 131k | $0.89 | — | $0.89 |
-| `meta-llama/llama-4-maverick` | 1.04858M | $0.25 | — | $1.00 |
-| `meta-llama/llama-4-scout` | 328k | $0.14 | — | $0.43 |
+| `meta-llama/llama-3.3-70b-instruct` | 131k | $0.12 | — | $0.40 |
+| `meta-llama/llama-4-maverick` | 1.04858M | $0.25 | — | $0.87 |
+| `meta-llama/llama-4-scout` | 328k | $0.12 | — | $0.38 |
 | `meta-llama/llama-guard-4-12b` | 164k | $0.22 | — | $0.22 |
-| `meta/muse-glimmer-30b` | 131k | $0.38 | — | $1.50 |
+| `meta/muse-glimmer-30b` | 131k | $0.38 | — | $1.38 |
 | `meta/muse-spark-1.1` | 1.04858M | $1.56 | — | $5.31 |
 | `meta/muse-spark-1.2` | 1.04858M | $1.56 | — | $5.31 |
 | `meta/muse-spark-1.2-contributor` | 1.04858M | $0.12 | — | $0.25 |
+| `meta/muse-spark-1.3` | 1.04858M | $1.56 | — | $5.31 |
+| `meta/muse-spark-1.3-contributor` | 1.04858M | $0.12 | — | $0.25 |
 | `microsoft/phi-4` | 16k | $0.09 | — | $0.18 |
 | `microsoft/wizardlm-2-8x22b` | 66k | $0.78 | — | $0.78 |
 | `minimax/minimax-01` | 1.00019M | $0.25 | — | $1.38 |
@@ -298,7 +304,7 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `minimax/minimax-m3` | 1.04858M | $0.38 | — | $1.50 |
 | `minimax/minimax-m3:free` | 1.04858M | free | — | free |
 | `mistralai/codestral-2508` | 256k | $0.38 | — | $1.12 |
-| `mistralai/devstral-2512` | 262k | $0.55 | — | $2.75 |
+| `mistralai/devstral-2512` | 262k | $0.50 | — | $2.50 |
 | `mistralai/ministral-14b-2512` | 262k | $0.25 | — | $0.25 |
 | `mistralai/ministral-3b-2512` | 131k | $0.12 | — | $0.12 |
 | `mistralai/ministral-8b-2512` | 262k | $0.19 | — | $0.19 |
@@ -319,7 +325,7 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `moonshotai/kimi-k2` | 131k | $0.71 | — | $2.88 |
 | `moonshotai/kimi-k2-0905` | 262k | $0.75 | — | $3.12 |
 | `moonshotai/kimi-k2-thinking` | 262k | $0.75 | — | $3.12 |
-| `moonshotai/kimi-k2.5` | 262k | $0.75 | $0.12 | $3.75 |
+| `moonshotai/kimi-k2.5` | 262k | $0.56 | $0.12 | $2.81 |
 | `moonshotai/kimi-k2.6` | 256k | $1.19 | — | $5.00 |
 | `moonshotai/kimi-k2.7-code` | 262k | $0.83 | — | $4.25 |
 | `moonshotai/kimi-k3` | 1.04858M | $3.75 | — | $18.75 |
@@ -335,8 +341,9 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256k | free | — | free |
 | `nvidia/nemotron-3-super-120b-a12b` | 262k | $0.11 | — | $0.50 |
 | `nvidia/nemotron-3-super-120b-a12b:free` | 262k | free | — | free |
-| `nvidia/nemotron-3-ultra-550b-a55b` | 1M | $0.62 | — | $2.75 |
+| `nvidia/nemotron-3-ultra-550b-a55b` | 1M | $0.78 | — | $3.91 |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1M | free | — | free |
+| `nvidia/nemotron-3.5-content-safety` | 131k | $0.25 | — | $0.25 |
 | `nvidia/nemotron-3.5-content-safety:free` | 128k | free | — | free |
 | `nvidia/nemotron-3.5-lightning` | 262k | $0.10 | — | $0.25 |
 | `nvidia/nemotron-3.5-lightning:free` | 1M | free | — | free |
@@ -381,6 +388,8 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `openai/gpt-5.6-sol-pro` | 1.05M | $2.50 | — | $12.50 |
 | `openai/gpt-5.6-terra` | 1.05M | $2.50 | — | $15.00 |
 | `openai/gpt-5.6-terra-pro` | 1.05M | $2.50 | — | $15.00 |
+| `openai/gpt-6-astra` | 1.05M | $12.50 | — | $62.50 |
+| `openai/gpt-6-astra-pro` | 1.05M | $12.50 | — | $62.50 |
 | `openai/gpt-chat-latest` | 400k | $6.25 | — | $37.50 |
 | `openai/gpt-oss-120b` | 131k | $0.05 | — | $0.21 |
 | `openai/gpt-oss-20b` | 131k | $0.04 | — | $0.16 |
@@ -413,10 +422,10 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `qwen/qwen-2.5-coder-32b-instruct` | 33k | $0.83 | — | $1.25 |
 | `qwen/qwen-plus` | 1M | $0.33 | — | $0.98 |
 | `qwen/qwen-plus-2025-07-28` | 1M | $0.33 | — | $0.98 |
-| `qwen/qwen2.5-vl-72b-instruct` | 32k | $0.31 | — | $0.94 |
+| `qwen/qwen2.5-vl-72b-instruct` | 32k | $1.00 | — | $1.25 |
 | `qwen/qwen3-14b` | 41k | $0.15 | — | $0.30 |
 | `qwen/qwen3-235b-a22b` | 131k | $0.57 | — | $2.27 |
-| `qwen/qwen3-235b-a22b-2507` | 262k | $0.11 | — | $0.44 |
+| `qwen/qwen3-235b-a22b-2507` | 262k | $0.11 | — | $0.69 |
 | `qwen/qwen3-235b-a22b-thinking-2507` | 131k | $0.29 | — | $2.88 |
 | `qwen/qwen3-30b-a3b` | 41k | $0.15 | — | $0.62 |
 | `qwen/qwen3-30b-a3b-instruct-2507` | 262k | $0.06 | — | $0.24 |
@@ -441,13 +450,13 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `qwen/qwen3-vl-8b-thinking` | 131k | $0.22 | — | $2.62 |
 | `qwen/qwen3.5-122b-a10b` | 262k | $0.36 | — | $3.00 |
 | `qwen/qwen3.5-27b` | 262k | $0.24 | — | $1.95 |
-| `qwen/qwen3.5-35b-a3b` | 262k | $0.31 | — | $1.56 |
-| `qwen/qwen3.5-397b-a17b` | 262k | $0.49 | — | $2.92 |
+| `qwen/qwen3.5-35b-a3b` | 262k | $0.10 | — | $0.94 |
+| `qwen/qwen3.5-397b-a17b` | 262k | $0.69 | — | $4.38 |
 | `qwen/qwen3.5-9b` | 262k | $0.12 | — | $0.19 |
 | `qwen/qwen3.5-flash-02-23` | 1M | $0.08 | — | $0.33 |
 | `qwen/qwen3.5-plus-02-15` | 1M | $0.33 | — | $1.95 |
 | `qwen/qwen3.5-plus-20260420` | 1M | $0.38 | — | $2.25 |
-| `qwen/qwen3.6-27b` | 262k | $0.75 | — | $4.50 |
+| `qwen/qwen3.6-27b` | 262k | $0.38 | — | $2.50 |
 | `qwen/qwen3.6-35b-a3b` | 262k | $0.12 | — | $1.12 |
 | `qwen/qwen3.6-flash` | 1M | $0.23 | — | $1.41 |
 | `qwen/qwen3.6-max-preview` | 262k | $1.28 | — | $7.70 |
@@ -456,9 +465,9 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `qwen/qwen3.7-max` | 1M | $1.84 | — | $5.53 |
 | `qwen/qwen3.7-plus` | 1M | $0.40 | — | $1.60 |
 | `qwen/qwen3.8-2.4t-a95b` | 1.04858M | $2.50 | — | $7.50 |
-| `qwen/qwen3.8-27b` | 1M | $0.53 | — | $3.19 |
+| `qwen/qwen3.8-27b` | 1M | $0.53 | — | $3.75 |
 | `qwen/qwen3.8-flash` | 1M | $0.19 | — | $0.59 |
-| `qwen/qwen3.8-max` | 1M | $2.50 | — | $7.50 |
+| `qwen/qwen3.8-max-0902` | 1M | $2.50 | — | $7.50 |
 | `rekaai/reka-edge` | 16k | $0.12 | — | $0.12 |
 | `rekaai/reka-flash-3` | 66k | $0.12 | — | $0.25 |
 | `relace/relace-apply-3` | 256k | $1.06 | — | $1.56 |
@@ -480,11 +489,11 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `thedrummer/cydonia-24b-v4.1` | 131k | $0.38 | — | $0.62 |
 | `thedrummer/skyfall-36b-v2` | 33k | $0.69 | — | $1.00 |
 | `thedrummer/unslopnemo-12b` | 33k | $0.50 | — | $0.50 |
-| `thinkingmachines/inkling` | 1.04858M | $1.19 | — | $5.06 |
+| `thinkingmachines/inkling` | 1.04858M | $1.25 | — | $5.06 |
 | `thinkingmachines/inkling-small` | 524k | $0.56 | — | $1.50 |
 | `thinkingmachines/inkling-small:free` | 262k | free | — | free |
 | `thinkingmachines/inkling:free` | 262k | free | — | free |
-| `undi95/remm-slerp-l2-13b` | 6k | $0.56 | — | $0.81 |
+| `undi95/remm-slerp-l2-13b` | 6k | $0.44 | — | $0.81 |
 | `upstage/solar-pro-3` | 131k | $0.19 | — | $0.75 |
 | `upstage/solar-pro4` | 524k | $0.04 | — | $0.15 |
 | `writer/palmyra-x5` | 1.04M | $0.75 | — | $7.50 |
@@ -499,14 +508,14 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `z-ai/glm-4.5` | 131k | $0.75 | — | $2.75 |
 | `z-ai/glm-4.5-air` | 131k | $0.16 | — | $1.06 |
 | `z-ai/glm-4.5v` | 66k | $0.75 | — | $2.25 |
-| `z-ai/glm-4.6` | 205k | $0.54 | — | $2.19 |
+| `z-ai/glm-4.6` | 205k | $0.69 | — | $2.75 |
 | `z-ai/glm-4.6v` | 131k | $0.38 | — | $1.12 |
 | `z-ai/glm-4.7` | 203k | $0.50 | free | $2.19 |
 | `z-ai/glm-4.7-flash` | 203k | $0.07 | free | $0.50 |
 | `z-ai/glm-5` | 203k | $0.75 | — | $2.40 |
 | `z-ai/glm-5-turbo` | 203k | $1.50 | — | $5.00 |
-| `z-ai/glm-5.1` | 203k | $1.57 | — | $4.95 |
-| `z-ai/glm-5.2` | 1.04858M | $1.49 | — | $4.68 |
+| `z-ai/glm-5.1` | 203k | $1.21 | — | $3.79 |
+| `z-ai/glm-5.2` | 1.04858M | $1.21 | — | $3.79 |
 | `z-ai/glm-5.2:free` | 256k | free | — | free |
 | `z-ai/glm-5.3` | 1.04858M | $1.75 | — | $5.50 |
 | `z-ai/glm-5.3-flash` | 1.31072M | $0.09 | — | $0.31 |
@@ -636,6 +645,7 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `dashscope/qwen3.8-27b` | 1M | $0.62 | $3.75 |
 | `dashscope/qwen3.8-flash` | 1M | $0.19 | $0.59 |
 | `dashscope/qwen3.8-max` | 1M | $2.50 | $7.50 |
+| `dashscope/qwen3.8-max-0902` | 262k? | $2.50 | $7.50 |
 | `dashscope/qwq-plus` | 98k | $1.00 | $3.00 |
 | `dashscope/qwq-plus-2025-03-05` | 131k | $1.00 | $3.00 |
 
@@ -697,18 +707,10 @@ A context marked **`?`** was never published by the provider — it is that prov
 
 | Model | Context | Input ($/M) | Output ($/M) |
 |---|---:|---:|---:|
-| `moonshot/kimi-k2.5` | 262k | $0.75 | $3.75 |
 | `moonshot/kimi-k2.6` | 262k | $1.19 | $5.00 |
 | `moonshot/kimi-k2.7-code` | 262k | $1.19 | $5.00 |
 | `moonshot/kimi-k2.7-code-highspeed` | 262k | $2.38 | $10.00 |
 | `moonshot/kimi-k3` | 1.04858M | $3.75 | $18.75 |
-| `moonshot/moonshot-v1-128k` | 131k | $2.50 | $6.25 |
-| `moonshot/moonshot-v1-128k-vision-preview` | 131k | $2.50 | $6.25 |
-| `moonshot/moonshot-v1-32k` | 33k | $1.25 | $3.75 |
-| `moonshot/moonshot-v1-32k-vision-preview` | 33k | $1.25 | $3.75 |
-| `moonshot/moonshot-v1-8k` | 8k | $0.25 | $2.50 |
-| `moonshot/moonshot-v1-8k-vision-preview` | 8k | $0.25 | $2.50 |
-| `moonshot/moonshot-v1-auto` | 131k | $2.50 | $6.25 |
 
 ### Groq
 
@@ -717,6 +719,7 @@ A context marked **`?`** was never published by the provider — it is that prov
 | `groq/openai/gpt-oss-120b` | 131k | $0.19 | $0.75 |
 | `groq/openai/gpt-oss-20b` | 131k | $0.09 | $0.38 |
 | `groq/qwen/qwen3.6-27b` | 131k | $0.75 | $3.75 |
+| `groq/qwen/qwen3.8-27b` | 131k | $1.00 | $5.00 |
 
 ### LTX
 
